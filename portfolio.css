@@ -1,0 +1,184 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* NAVBAR */ 
+nav{
+ display:flex;
+ justify-content: space-around;
+ padding: 15px 5%;
+ background: orangered;
+ color: #111;
+ position: sticky;
+ top: 0;
+}
+nav ul{
+ display: flex;
+ gap: 25px;
+ list-style: none;
+}
+nav a{
+ text-decoration: none;
+ color: #111;
+ font-weight: bold;
+}
+nav a:hover{
+ color: white;
+}
+
+/* HERO */
+.hero {
+ height: 100vh;
+ background: url(./Images/top-view-man-using-his-laptop.jpg);
+ background-size: cover;
+ background-position: center;
+ position: relative;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ text-transform: capitalize;
+ text-align:center ;
+ font-size: 2rem;
+ color: orangered;
+}
+
+.hero-overlay{
+ width: 100%;
+ height: 100%;
+ background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content{
+ position: relative;
+ z-index: 1;
+ margin: 0 auto;
+ transform: translateY(300px);
+}
+
+.hero-content h1{
+ font-family: space Grotesk;
+}
+
+.hero-content p{
+ font-family: Inter sans-serif;
+}
+.hero-button{
+ margin-top: 1.5rem;
+}
+.btn{
+ background: orangered;
+ color: black;
+ padding: 0.8rem 1.6rem;
+ border-radius: 10px;
+ text-decoration: none;
+ margin: 0 0.5rem;
+ font-weight: 600;
+
+}
+
+/*ABOUT*/
+.about{
+ background: orangered;
+ padding: 4rem 1.5rem;
+ 
+}
+.about-container{
+ display: flex;
+ align-items: center;
+ gap: 80px;
+ max-width:1100px ;
+ margin: auto;
+ min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+ .about-container {
+  flex-direction: column;
+  text-align: center;
+ }
+
+ .about-img {
+  width: 220px;
+ }
+}
+.about-img{
+ width: 300px;
+ border-radius: none;
+}
+.about-text{
+ flex: 1;
+ line-height: 1.6;
+ font-size: larger;
+}
+
+/*skills*/
+.skills {
+ padding:4rem 2rem;
+ text-align: center;
+ height: 40vh;
+}
+
+.skills .skill-list {
+ display: flex;
+ justify-content: center;
+ gap: 2rem;
+ flex-wrap: wrap;
+ cursor: pointer;
+ transform: translateY(0.3s ease);
+}
+.skills h2{
+ margin-bottom: 2rem;
+}
+
+.skill-list span{
+background: orangered;
+padding: 0.6rem 1.2rem;
+border-radius: 20px;
+font-weight: bold;
+}
+
+/*pojects*/
+.grid{
+ max-width: 1200px;
+ padding: 2.5rem 1.5rem;
+ margin: 0 auto;
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 2rem;
+}
+.card{
+ background: #111;
+ color: white;
+ font-weight: bold;
+ padding:2rem;
+ border-radius: 10px;
+ transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.projects h2{
+ text-align: center;
+ color: black;
+}
+.projects{
+ background: orangered ;
+ height: 50vh;
+}
+
+/*contact*/
+.contact{
+ padding: 40px 20px;
+ text-align: center;
+ min-height: 30vh;
+ line-height: 2rem;
+ font-size: larger;
+}
+
+/*footer*/
+footer{
+ padding: 1rem;
+ text-align: center;
+ background: orangered;
+ font-weight: bold;
+}
